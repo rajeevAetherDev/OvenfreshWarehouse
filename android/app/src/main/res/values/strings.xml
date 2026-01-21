@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OvenFresh</string>
+    
+    <!-- Login -->
+    <string name="login_title">Welcome</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="logging_in">Signing in…</string>
+    
+    <!-- Home -->
+    <string name="home_greeting">Hello, %s</string>
+    <string name="tap_to_scan">Tap anywhere to scan</string>
+    <string name="or_select_task">or select a task</string>
+    
+    <!-- Menu Items -->
+    <string name="menu_grn">Receive Goods</string>
+    <string name="menu_quality">Quality Check</string>
+    <string name="menu_picking">Pick Items</string>
+    <string name="menu_move">Move Stock</string>
+    <string name="menu_detail">View Details</string>
+    <string name="menu_preplist">Prep List</string>
+    <string name="menu_production">Production</string>
+    <string name="menu_damage">Report Damage</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Logout</string>
+    
+    <!-- Scanner -->
+    <string name="scanner_hint">Point camera at barcode</string>
+    <string name="scanner_processing">Processing…</string>
+    <string name="scanner_not_found">Barcode not found</string>
+    
+    <!-- GRN -->
+    <string name="grn_title">Receive Goods</string>
+    <string name="grn_scan_invoice">Scan invoice or vehicle</string>
+    <string name="grn_vehicle_no">Vehicle No</string>
+    <string name="grn_invoice_no">Invoice No</string>
+    <string name="grn_scan_items">Scan items to receive</string>
+    <string name="grn_item_scanned">Item scanned</string>
+    <string name="grn_enter_qty">Enter quantity</string>
+    <string name="grn_confirm">Confirm Receipt</string>
+    
+    <!-- Quality -->
+    <string name="qc_title">Quality Check</string>
+    <string name="qc_scan_lot">Scan lot barcode</string>
+    <string name="qc_pass">PASS</string>
+    <string name="qc_fail">FAIL</string>
+    <string name="qc_hold">HOLD</string>
+    <string name="qc_notes_hint">Notes (optional)</string>
+    <string name="qc_confirm">Submit QC Result</string>
+    
+    <!-- Picking -->
+    <string name="picking_title">Pick Items</string>
+    <string name="picking_assignment">Assignment %s</string>
+    <string name="picking_items_remaining">%d items remaining</string>
+    <string name="picking_go_to_location">Go to: %s</string>
+    <string name="picking_scan_item">Scan item</string>
+    <string name="picking_confirm">Confirm Pick</string>
+    
+    <!-- Move -->
+    <string name="move_title">Move Stock</string>
+    <string name="move_scan_item">Scan item to move</string>
+    <string name="move_scan_from">Scan FROM location</string>
+    <string name="move_scan_to">Scan TO location</string>
+    <string name="move_enter_qty">Enter quantity</string>
+    <string name="move_confirm">Confirm Move</string>
+    
+    <!-- Detail -->
+    <string name="detail_title">Item Details</string>
+    <string name="detail_scan">Scan item or location</string>
+    <string name="detail_item">Item</string>
+    <string name="detail_location">Location</string>
+    <string name="detail_lot">Lot</string>
+    <string name="detail_qty">Quantity</string>
+    <string name="detail_expiry">Expiry</string>
+    <string name="detail_qc_status">QC Status</string>
+    
+    <!-- Prep List -->
+    <string name="preplist_title">Chef\'s Prep List</string>
+    <string name="preplist_today">Today\'s Orders</string>
+    <string name="preplist_item">%s × %s</string>
+    
+    <!-- Production -->
+    <string name="production_title">Production</string>
+    <string name="production_select_batch">Select Batch</string>
+    <string name="production_step">Step %d of %d</string>
+    <string name="production_ingredient">%s</string>
+    <string name="production_target">Target: %s %s</string>
+    <string name="production_scan_ingredient">Scan ingredient</string>
+    <string name="production_place_on_scale">Place on scale</string>
+    <string name="production_weight">Weight: %s %s</string>
+    <string name="production_within_tolerance">✓ Within tolerance</string>
+    <string name="production_out_of_tolerance">✗ Out of tolerance</string>
+    <string name="production_confirm_weight">Confirm Weight</string>
+    <string name="production_next_step">Next Step</string>
+    <string name="production_complete">Complete Batch</string>
+    
+    <!-- Damage -->
+    <string name="damage_title">Report Damage</string>
+    <string name="damage_scan_item">Scan damaged item</string>
+    <string name="damage_enter_qty">Enter damaged quantity</string>
+    <string name="damage_reason_hint">Reason for damage</string>
+    <string name="damage_confirm">Report Damage</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_server">Server URL</string>
+    <string name="settings_printer">Printer IP</string>
+    <string name="settings_scale">Scale IP</string>
+    <string name="settings_test_printer">Test Printer</string>
+    <string name="settings_test_scale">Test Scale</string>
+    <string name="settings_save">Save Settings</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="success">Success</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+    <string name="qty">Qty</string>
+    <string name="uom">UOM</string>
+</resources>
+

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors - Warm Bakery Theme -->
+    <color name="primary">#D84315</color>
+    <color name="primary_dark">#BF360C</color>
+    <color name="primary_light">#FF6E40</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- Secondary -->
+    <color name="secondary">#FFA726</color>
+    <color name="secondary_dark">#FB8C00</color>
+    <color name="on_secondary">#000000</color>
+    
+    <!-- Background -->
+    <color name="background">#FFF8E1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_background">#1B1B1B</color>
+    <color name="on_surface">#1B1B1B</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- QC Status -->
+    <color name="qc_pass">#4CAF50</color>
+    <color name="qc_fail">#F44336</color>
+    <color name="qc_hold">#FF9800</color>
+    <color name="qc_pending">#9E9E9E</color>
+    
+    <!-- Menu Cards -->
+    <color name="card_grn">#E3F2FD</color>
+    <color name="card_quality">#F3E5F5</color>
+    <color name="card_picking">#E8F5E9</color>
+    <color name="card_move">#FFF3E0</color>
+    <color name="card_detail">#E0F7FA</color>
+    <color name="card_preplist">#FCE4EC</color>
+    <color name="card_production">#FFF8E1</color>
+    <color name="card_damage">#FFEBEE</color>
+</resources>
+

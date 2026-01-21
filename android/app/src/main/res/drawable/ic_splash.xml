@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bread/Bakery Icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20C35,20 20,35 20,54C20,73 35,88 54,88C73,88 88,73 88,54C88,35 73,20 54,20ZM54,80C39.6,80 28,68.4 28,54C28,39.6 39.6,28 54,28C68.4,28 80,39.6 80,54C80,68.4 68.4,80 54,80Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,35C45.2,35 38,42.2 38,51C38,54.5 39.2,57.7 41.2,60.2L44.5,56.9C43.2,55.2 42.5,53.2 42.5,51C42.5,44.7 47.7,39.5 54,39.5C60.3,39.5 65.5,44.7 65.5,51C65.5,53.2 64.8,55.2 63.5,56.9L66.8,60.2C68.8,57.7 70,54.5 70,51C70,42.2 62.8,35 54,35Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,47C51.8,47 50,48.8 50,51C50,53.2 51.8,55 54,55C56.2,55 58,53.2 58,51C58,48.8 56.2,47 54,47Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,62L54,70L62,62L54,66Z"/>
+</vector>
+
